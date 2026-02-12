@@ -1,0 +1,33 @@
+body {
+  margin: 0;
+  overflow: hidden;
+}
+
+.controls {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+canvas {
+  position: absolute;
+}
+svg {
+  position: absolute;
+  display: none;
+}
+.love-text {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 38px;
+  color: white;
+  font-weight: bold;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  text-align: center;
+  text-shadow: 0 0 15px rgba(255,255,255,0.8);
+  z-index: 999;
+  pointer-events: none;
+}
